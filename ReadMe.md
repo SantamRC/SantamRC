@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Santam Roy Choudhury, Software Engineer at Publicis Sapient. Builds with Java and Spring Boot, MERN, React Native, Flutter and Python." />
+<img src="./assets/header.svg" width="100%" alt="Santam Roy Choudhury, software engineer and open-source contributor. Builds with Java and Spring Boot, MERN, React Native, Flutter and Python." />
 
 <a href="https://santam-rc-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-santam--rc--portfolio-161b22?style=flat-square&labelColor=0a0c10&color=161b22&logo=vercel&logoColor=7ee0ff" alt="Portfolio" /></a>
 <a href="https://santam-rc-rn-portfolio.vercel.app"><img src="https://img.shields.io/badge/React_Native-portfolio-161b22?style=flat-square&labelColor=0a0c10&color=161b22&logo=react&logoColor=7ee0ff" alt="React Native portfolio" /></a>
@@ -12,34 +12,27 @@
 
 ### About
 
-I'm a software engineer at **Publicis Sapient**, building banking software for **NatWest**. I work end to end: **Java and Spring Boot** services, **MERN** web apps, and **React Native** apps for Android and iOS. In open source I write **Flutter** and **Python**.
+I build across the stack: **Java and Spring Boot** services, **MERN** web apps, and **React Native** apps for Android and iOS. In open source I mostly write **Flutter** and **Python**.
 
-- Shipped **[KinoKrate](https://play.google.com/store/apps/details?id=com.kinokrate.mobile)**, a React Native app for AI film and series picks, on Google Play
 - **Google Summer of Code 2026** at CircuitVerse, building server-driven UI in Flutter
-- **IRIS-HEP Fellow 2021**: property-based tests for Awkward Array, with a talk at PyHEP, CERN
-- B.Tech from **NIT Durgapur**. Tabs over spaces. Coffee over everything.
+- **IRIS-HEP Fellow**: property-based tests for Awkward Array, with a talk at PyHEP, CERN
+- Hacktoberfest contributor (badges at the bottom)
+- Shipped **[KinoKrate](https://play.google.com/store/apps/details?id=com.kinokrate.mobile)**, a React Native app for AI film and series picks, on Google Play
+- Tabs over spaces. Coffee over everything.
 
 ### Stack
 
 <img src="./assets/stack.svg" width="100%" alt="Tech stack: Java (Spring Boot, Hibernate, PostgreSQL, MySQL, Redis, GraphQL), MERN (MongoDB, Express, React, Node.js, Redux, TypeScript, Vite), React Native (Android, iOS, Redux, Firebase, Jest), Flutter (Dart, Firebase) and Python (FastAPI, Django, NumPy, Hypothesis)." />
 
-### Featured
+### Open source
 
-<a href="https://play.google.com/store/apps/details?id=com.kinokrate.mobile"><img src="./assets/card-kinokrate.svg" width="49%" alt="KinoKrate: React Native app on Google Play that recommends films and series with AI" /></a>
 <a href="https://summerofcode.withgoogle.com/archive/2026/projects/GOfWxJHE"><img src="./assets/card-gsoc.svg" width="49%" alt="Google Summer of Code 2026 at CircuitVerse: server-driven UI in Flutter" /></a>
 <a href="https://iris-hep.org/fellows/SantamRC.html"><img src="./assets/card-irishep.svg" width="49%" alt="IRIS-HEP fellowship: property-based testing for Awkward Array" /></a>
-<a href="https://github.com/SantamRC/Mediwell"><img src="./assets/card-mediwell.svg" width="49%" alt="Mediwell: React Native diabetes companion with ML, built at Digital Product School, Munich" /></a>
 
-### Experience
+### Projects
 
-| When | Where | What |
-| :-- | :-- | :-- |
-| 2026 – now | **Publicis Sapient** | Software Engineer · NatWest · React Native, Java, Spring Boot |
-| 2026 | **Google Summer of Code** | CircuitVerse · Flutter, server-driven UI |
-| 2023 – 2026 | **Accenture** | Software Engineer · React Native, Java microservices |
-| 2021 | **IRIS-HEP** | Fellow · Awkward Array testing, PyHEP talk at CERN |
-| 2021 | **Digital Product School** | Mediwell · React Native and ML, Munich |
-| 2019 – 2023 | **NIT Durgapur** | B.Tech |
+<a href="https://play.google.com/store/apps/details?id=com.kinokrate.mobile"><img src="./assets/card-kinokrate.svg" width="49%" alt="KinoKrate: React Native app on Google Play that recommends films and series with AI" /></a>
+<a href="https://github.com/SantamRC/Mediwell"><img src="./assets/card-mediwell.svg" width="49%" alt="Mediwell: React Native diabetes companion with ML suggestions" /></a>
 
 ### GitHub
 
