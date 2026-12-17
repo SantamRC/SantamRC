@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="250" viewBox="0 0 640 250" role="img" aria-label="KinoKrate: React Native · AI movie &amp; series recommender. Picks films and series from your taste, mood and history, in any language, with where to watch them.">
+<title>KinoKrate</title>
+<style>
+  .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .heavy { font-family: 'Arial Black', 'Helvetica Neue', Arial, sans-serif; font-weight: 900; }
+  @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  .blink { animation: blink 1.1s steps(1) infinite; }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; }
+  }
+
+  @keyframes sweep { from { transform: translateX(-260px); } to { transform: translateX(700px); } }
+  .sweep { animation: sweep 4.5s cubic-bezier(.6,0,.4,1) infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .spin { animation: spin 14s linear infinite; transform-origin: 548px 92px; }
+  @keyframes bob { to { transform: translateY(-6px); } }
+  .bob { animation: bob 2.2s ease-in-out infinite alternate; }
+  @keyframes dash { to { stroke-dashoffset: -60; } }
+  .dash { animation: dash 2.5s linear infinite; }
+</style>
+<defs>
+  <linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#61dafb" stop-opacity="0"/><stop offset=".5" stop-color="#61dafb"/><stop offset="1" stop-color="#61dafb" stop-opacity="0"/></linearGradient>
+  <radialGradient id="gl" cx="88%" cy="20%" r="55%"><stop offset="0" stop-color="#61dafb" stop-opacity=".18"/><stop offset="1" stop-color="#61dafb" stop-opacity="0"/></radialGradient>
+  <clipPath id="c"><rect width="640" height="250" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="640" height="250" fill="#0b0e11"/>
+  <rect width="640" height="250" fill="url(#gl)"/>
+  <rect class="sweep" x="0" y="0" width="240" height="3" fill="url(#sw)"/>
+  <rect x="470" y="64" width="28" height="42" rx="4" fill="#e9f0ea" opacity="0.12" class=""/><rect x="504" y="56" width="28" height="42" rx="4" fill="#61dafb" opacity="1" class="bob"/><rect x="538" y="64" width="28" height="42" rx="4" fill="#e9f0ea" opacity="0.12" class=""/><rect x="572" y="64" width="28" height="42" rx="4" fill="#e9f0ea" opacity="0.12" class=""/><path d="M515 70 l10 6 -10 6 z" fill="#050607" class="bob"/>
+  <rect x="28" y="26" width="187" height="24" fill="#61dafb"/>
+  <text x="38" y="42.5" class="mono" font-size="12" font-weight="700" letter-spacing="1.4" fill="#050607">LIVE ON GOOGLE PLAY</text>
+  <text x="28" y="94" class="heavy" font-size="32" fill="#e9f0ea">KinoKrate</text>
+  <text x="28" y="116" class="mono" font-size="13.5" fill="#61dafb">React Native · AI movie &amp; series recommender</text>
+  <text x="28" y="142" class="sans" font-size="15" fill="#94a199">Picks films and series from your taste, mood and history,</text><text x="28" y="164" class="sans" font-size="15" fill="#94a199">in any language, with where to watch them.</text>
+  <rect x="28" y="200" width="111" height="24" rx="12" fill="none" stroke="#e9f0ea" stroke-opacity=".18"/><text x="83" y="216.5" text-anchor="middle" class="mono" font-size="12" fill="#94a199">React Native</text><rect x="146.8" y="200" width="74" height="24" rx="12" fill="none" stroke="#e9f0ea" stroke-opacity=".18"/><text x="184" y="216.5" text-anchor="middle" class="mono" font-size="12" fill="#94a199">Android</text><rect x="228.60000000000002" y="200" width="37" height="24" rx="12" fill="none" stroke="#e9f0ea" stroke-opacity=".18"/><text x="247" y="216.5" text-anchor="middle" class="mono" font-size="12" fill="#94a199">AI</text><rect x="273.40000000000003" y="200" width="52" height="24" rx="12" fill="none" stroke="#e9f0ea" stroke-opacity=".18"/><text x="299" y="216.5" text-anchor="middle" class="mono" font-size="12" fill="#94a199">TMDB</text>
+  <text x="612" y="218" text-anchor="end" class="mono" font-size="20" fill="#61dafb">↗</text>
+</g>
+<rect x=".5" y=".5" width="639" height="249" rx="20" fill="none" stroke="#e9f0ea" stroke-opacity=".1"/>
+</svg>
