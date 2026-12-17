@@ -1,41 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="250" viewBox="0 0 640 250" role="img" aria-label="Mediwell: React Native · FastAPI · ML. Type 1 diabetes companion: CGM data in, ML suggestions out, to avoid hypo- and hyperglycaemia. Team of five.">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-label="Mediwell: React Native diabetes companion with ML, built at Digital Product School in Munich">
 <title>Mediwell</title>
 <style>
   .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
-  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
-  .heavy { font-family: 'Arial Black', 'Helvetica Neue', Arial, sans-serif; font-weight: 900; }
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif; }
   @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
   .blink { animation: blink 1.1s steps(1) infinite; }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  .grow { transform-box: fill-box; transform-origin: left center; animation: grow 1.2s cubic-bezier(.16,1,.3,1) both .2s; }
+  @keyframes up { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+  .up { animation: up .9s cubic-bezier(.16,1,.3,1) both; }
+  @keyframes drift { 0% { transform: translate(0, 0); } 100% { transform: translate(var(--dx), var(--dy)); } }
+  .drift { animation: drift 14s ease-in-out infinite alternate; }
+  @keyframes twinkle { 0%, 100% { opacity: .15; } 50% { opacity: 1; } }
+  .tw { animation: twinkle 3s ease-in-out infinite; }
+  @keyframes run { to { stroke-dashoffset: var(--per); } }
+  .run { animation: run 7s linear infinite; }
+  @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+  .bob { animation: bob 4s ease-in-out infinite; }
+  @keyframes pulse { 0% { transform: scale(.6); opacity: .9; } 100% { transform: scale(2.2); opacity: 0; } }
+  .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-out infinite; }
   @media (prefers-reduced-motion: reduce) {
     * { animation: none !important; }
+    .typed { clip-path: none !important; }
+    .moving, .caret { display: none; }
   }
-
-  @keyframes sweep { from { transform: translateX(-260px); } to { transform: translateX(700px); } }
-  .sweep { animation: sweep 4.5s cubic-bezier(.6,0,.4,1) infinite; }
-  @keyframes spin { to { transform: rotate(360deg); } }
-  .spin { animation: spin 14s linear infinite; transform-origin: 548px 92px; }
-  @keyframes bob { to { transform: translateY(-6px); } }
-  .bob { animation: bob 2.2s ease-in-out infinite alternate; }
-  @keyframes dash { to { stroke-dashoffset: -60; } }
-  .dash { animation: dash 2.5s linear infinite; }
 </style>
 <defs>
-  <linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#ff6b8b" stop-opacity="0"/><stop offset=".5" stop-color="#ff6b8b"/><stop offset="1" stop-color="#ff6b8b" stop-opacity="0"/></linearGradient>
-  <radialGradient id="gl" cx="88%" cy="20%" r="55%"><stop offset="0" stop-color="#ff6b8b" stop-opacity=".18"/><stop offset="1" stop-color="#ff6b8b" stop-opacity="0"/></radialGradient>
-  <clipPath id="c"><rect width="640" height="250" rx="20"/></clipPath>
+  <linearGradient id="brand" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#f472b6"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  <linearGradient id="brandV" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f472b6"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#eef0ff" fill-opacity=".07"/></pattern>
+
+  <clipPath id="frame"><rect width="640" height="320" rx="26"/></clipPath>
+  <radialGradient id="glow" cx="82%" cy="45%" r="60%"><stop offset="0" stop-color="#fb7185" stop-opacity=".28"/><stop offset="1" stop-color="#fb7185" stop-opacity="0"/></radialGradient>
 </defs>
-<g clip-path="url(#c)">
-  <rect width="640" height="250" fill="#0b0e11"/>
-  <rect width="640" height="250" fill="url(#gl)"/>
-  <rect class="sweep" x="0" y="0" width="240" height="3" fill="url(#sw)"/>
-  <rect x="460" y="74" width="160" height="38" fill="#ff6b8b" opacity=".08"/><polyline points="460,89.5 468,85.1 476,88.6 484,83.3 492,85.6 500,85.0 508,80.2 516,82.6 524,78.0 532,112.0 540,112.0 548,102.3 556,99.2 564,102.3 572,95.0 580,90.5 588,92.6 596,98.7 604,98.5 612,95.7 620,101.7" fill="none" stroke="#e9f0ea" stroke-width="2" stroke-dasharray="6 3" class="dash"/><circle cx="536" cy="56" r="5" fill="#ff6b8b" class="bob"/>
-  <rect x="28" y="26" width="293" height="24" fill="#ff6b8b"/>
-  <text x="38" y="42.5" class="mono" font-size="12" font-weight="700" letter-spacing="1.4" fill="#050607">DIGITAL PRODUCT SCHOOL · MUNICH</text>
-  <text x="28" y="94" class="heavy" font-size="32" fill="#e9f0ea">Mediwell</text>
-  <text x="28" y="116" class="mono" font-size="13.5" fill="#ff6b8b">React Native · FastAPI · ML</text>
-  <text x="28" y="142" class="sans" font-size="15" fill="#94a199">Type 1 diabetes companion: CGM data in, ML suggestions</text><text x="28" y="164" class="sans" font-size="15" fill="#94a199">out, to avoid hypo- and hyperglycaemia. Team of five.</text>
-  <rect x="28" y="200" width="111" height="24" rx="12" fill="none" stroke="#e9f0ea" stroke-opacity=".18"/><text x="83" y="216.5" text-anchor="middle" class="mono" font-size="12" fill="#94a199">React Native</text><rect x="146.8" y="200" width="74" height="24" rx="12" fill="none" stroke="#e9f0ea" stroke-opacity=".18"/><text x="184" y="216.5" text-anchor="middle" class="mono" font-size="12" fill="#94a199">FastAPI</text><rect x="228.60000000000002" y="200" width="74" height="24" rx="12" fill="none" stroke="#e9f0ea" stroke-opacity=".18"/><text x="266" y="216.5" text-anchor="middle" class="mono" font-size="12" fill="#94a199">Node.js</text><rect x="310.40000000000003" y="200" width="37" height="24" rx="12" fill="none" stroke="#e9f0ea" stroke-opacity=".18"/><text x="329" y="216.5" text-anchor="middle" class="mono" font-size="12" fill="#94a199">ML</text>
-  <text x="612" y="218" text-anchor="end" class="mono" font-size="20" fill="#ff6b8b">↗</text>
+
+<g clip-path="url(#frame)">
+  <rect width="640" height="320" fill="#07051a"/>
+  <rect width="640" height="320" fill="url(#dots)"/>
+  <rect width="640" height="320" fill="url(#glow)"/>
+  <g transform="translate(-12 0)">
+  <style>
+    @keyframes draw { 0% { stroke-dashoffset: 100; } 70%, 100% { stroke-dashoffset: 0; } } .draw { animation: draw 5s ease-out infinite; }
+    @keyframes beat { 0%, 100% { transform: scale(1); } 15% { transform: scale(1.25); } 30% { transform: scale(1); } 45% { transform: scale(1.15); } }
+    .beat { transform-box: fill-box; transform-origin: center; animation: beat 1.4s ease-in-out infinite; }
+  </style>
+  <rect x="404" y="128" width="222" height="62" fill="#4ade80" fill-opacity=".09"/>
+  <text x="618" y="204" text-anchor="end" class="mono" font-size="11.5" fill="#4ade80" fill-opacity=".8">in range 70–180</text>
+  <path d="M404 80 H626" stroke="#eef0ff" stroke-opacity=".07"/><path d="M404 128 H626" stroke="#eef0ff" stroke-opacity=".07"/><path d="M404 190 H626" stroke="#eef0ff" stroke-opacity=".07"/><path d="M404 236 H626" stroke="#eef0ff" stroke-opacity=".07"/>
+  <path d="M408 182 C419.0 182 419.0 176 430 176 C441.0 176 441.0 160 452 160 C463.0 160 463.0 150 474 150 C485.0 150 485.0 118 496 118 C504.0 118 504.0 96 512 96 C520.0 96 520.0 104 528 104 C537.0 104 537.0 140 546 140 C556.0 140 556.0 168 566 168 C577.0 168 577.0 172 588 172 C597.0 172 597.0 164 606 164 C615.0 164 615.0 158 624 158" fill="none" stroke="#eef0ff" stroke-opacity=".1" stroke-width="3"/>
+  <path d="M408 182 C419.0 182 419.0 176 430 176 C441.0 176 441.0 160 452 160 C463.0 160 463.0 150 474 150 C485.0 150 485.0 118 496 118 C504.0 118 504.0 96 512 96 C520.0 96 520.0 104 528 104 C537.0 104 537.0 140 546 140 C556.0 140 556.0 168 566 168 C577.0 168 577.0 172 588 172 C597.0 172 597.0 164 606 164 C615.0 164 615.0 158 624 158" fill="none" stroke="#fb7185" stroke-width="3" stroke-linecap="round" pathLength="100" stroke-dasharray="100" class="draw"/>
+  <circle r="6" fill="#fb7185" class="moving"><animateMotion dur="5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.7;1" calcMode="spline" keySplines=".2 .7 .3 1;0 0 1 1" path="M408 182 C419.0 182 419.0 176 430 176 C441.0 176 441.0 160 452 160 C463.0 160 463.0 150 474 150 C485.0 150 485.0 118 496 118 C504.0 118 504.0 96 512 96 C520.0 96 520.0 104 528 104 C537.0 104 537.0 140 546 140 C556.0 140 556.0 168 566 168 C577.0 168 577.0 172 588 172 C597.0 172 597.0 164 606 164 C615.0 164 615.0 158 624 158"/></circle>
+  <g class="bob"><rect x="470" y="34" width="152" height="38" rx="19" fill="#0d0a26" stroke="#fb7185" stroke-opacity=".8"/>
+  <path class="beat" d="M492 47 c-4 -5 -12 -2 -10 4 c1 4 10 10 10 10 s9 -6 10 -10 c2 -6 -6 -9 -10 -4 z" fill="#fb7185"/>
+  <text x="512" y="59" class="sans" font-size="15" font-weight="700" fill="#eef0ff">112 <tspan font-weight="400" fill="#b3b0d6" font-size="12.5">mg/dL ↘</tspan></text></g></g>
+  <g class="up">
+    <rect x="32" y="30" width="137" height="30" rx="15" fill="#fb7185"/>
+    <text x="101" y="50" text-anchor="middle" class="mono" font-size="13" font-weight="700" letter-spacing="1.6" fill="#07051a">DPS · MUNICH</text>
+    <text x="30" y="118" class="sans" font-size="40" font-weight="800" letter-spacing="-1" fill="#eef0ff">Mediwell</text>
+    <text x="32" y="152" class="mono" font-size="15" fill="#fb7185">React Native · FastAPI · ML</text>
+    <text x="32" y="190" class="sans" font-size="17" fill="#b3b0d6">Type 1 diabetes companion: CGM</text><text x="32" y="215" class="sans" font-size="17" fill="#b3b0d6">data in, ML suggestions out.</text><text x="32" y="240" class="sans" font-size="17" fill="#b3b0d6">Built in a team of five.</text>
+    <rect x="32" y="262" width="124" height="30" rx="15" fill="#fb7185" fill-opacity=".1" stroke="#fb7185" stroke-opacity=".45"/><text x="94" y="282" text-anchor="middle" class="mono" font-size="13.5" fill="#eef0ff">React Native</text><rect x="164.39999999999998" y="262" width="83" height="30" rx="15" fill="#fb7185" fill-opacity=".1" stroke="#fb7185" stroke-opacity=".45"/><text x="206" y="282" text-anchor="middle" class="mono" font-size="13.5" fill="#eef0ff">FastAPI</text><rect x="255.79999999999995" y="262" width="42" height="30" rx="15" fill="#fb7185" fill-opacity=".1" stroke="#fb7185" stroke-opacity=".45"/><text x="277" y="282" text-anchor="middle" class="mono" font-size="13.5" fill="#eef0ff">ML</text>
+  </g>
 </g>
-<rect x=".5" y=".5" width="639" height="249" rx="20" fill="none" stroke="#e9f0ea" stroke-opacity=".1"/>
+<rect x="1" y="1" width="638" height="318" rx="25" fill="none" stroke="#fb7185" stroke-opacity=".3" stroke-width="1.5"/>
+<rect x="1" y="1" width="638" height="318" rx="25" fill="none" stroke="#fb7185" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="160 1760" class="run" style="--per:-1920px;animation-duration:8s"/>
 </svg>

@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-label="Journey: 2019 to 2023 B.Tech at NIT Durgapur. 2021 Digital Product School in Munich, building Mediwell with React Native and ML. 2021 IRIS-HEP Fellow, Awkward Array testing, talk at PyHEP, CERN. 2023 to 2026 Software Engineer at Accenture, React Native and Java. 2026 Google Summer of Code at CircuitVerse, Flutter server-driven UI. 2026 to now Software Engineer at Publicis Sapient for NatWest.">
+<title>Journey</title>
+<style>
+  .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif; }
+  @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  .blink { animation: blink 1.1s steps(1) infinite; }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  .grow { transform-box: fill-box; transform-origin: left center; animation: grow 1.2s cubic-bezier(.16,1,.3,1) both .2s; }
+  @keyframes up { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+  .up { animation: up .9s cubic-bezier(.16,1,.3,1) both; }
+  @keyframes drift { 0% { transform: translate(0, 0); } 100% { transform: translate(var(--dx), var(--dy)); } }
+  .drift { animation: drift 14s ease-in-out infinite alternate; }
+  @keyframes twinkle { 0%, 100% { opacity: .15; } 50% { opacity: 1; } }
+  .tw { animation: twinkle 3s ease-in-out infinite; }
+  @keyframes run { to { stroke-dashoffset: var(--per); } }
+  .run { animation: run 7s linear infinite; }
+  @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+  .bob { animation: bob 4s ease-in-out infinite; }
+  @keyframes pulse { 0% { transform: scale(.6); opacity: .9; } 100% { transform: scale(2.2); opacity: 0; } }
+  .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-out infinite; }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; }
+    .typed { clip-path: none !important; }
+    .moving, .caret { display: none; }
+  }
+
+  @keyframes ping { 0% { transform: scale(1); opacity: .9; } 12% { transform: scale(3); opacity: 0; } 100% { transform: scale(3); opacity: 0; } }
+  .ping { transform-box: fill-box; transform-origin: center; animation: ping 10s ease-out infinite; opacity: 0; }
+  @keyframes flow { to { stroke-dashoffset: -40; } }
+  .flow { animation: flow 1.2s linear infinite; }
+</style>
+<defs>
+  <linearGradient id="brand" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#f472b6"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  <linearGradient id="brandV" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f472b6"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#eef0ff" fill-opacity=".07"/></pattern>
+
+  <clipPath id="frame"><rect width="1280" height="560" rx="26"/></clipPath>
+  <radialGradient id="blob0"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.25"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient><radialGradient id="blob1"><stop offset="0" stop-color="#f472b6" stop-opacity="0.2"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient><radialGradient id="blob2"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.12"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient><linearGradient id="lineG" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="1220" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#f472b6"/></linearGradient><radialGradient id="comet"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="#f472b6" stop-opacity=".8"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient>
+</defs>
+
+<g clip-path="url(#frame)">
+  <rect width="1280" height="560" fill="#07051a"/><rect width="1280" height="560" fill="url(#dots)"/><ellipse class="drift" style="--dx:60px;--dy:20px;animation-duration:12.6s" cx="300" cy="380" rx="420" ry="160" fill="url(#blob0)"/><ellipse class="drift" style="--dx:-40px;--dy:-30px;animation-duration:13.0s" cx="1000" cy="300" rx="420" ry="160" fill="url(#blob1)"/><ellipse class="drift" style="--dx:60px;--dy:-30px;animation-duration:13.0s" cx="640" cy="520" rx="400" ry="100" fill="url(#blob2)"/><circle class="tw" style="animation-delay:-0.51s;animation-duration:4.4s" cx="1181" cy="423" r="1.4" fill="#eef0ff"/><circle class="tw" style="animation-delay:-0.71s;animation-duration:2.5s" cx="1200" cy="315" r="0.9" fill="#eef0ff"/><circle class="tw" style="animation-delay:-0.19s;animation-duration:3.8s" cx="648" cy="510" r="1.8" fill="#eef0ff"/><circle class="tw" style="animation-delay:-0.61s;animation-duration:2.7s" cx="999" cy="496" r="1.1" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.73s;animation-duration:3.1s" cx="1003" cy="497" r="1.1" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.64s;animation-duration:2.3s" cx="444" cy="167" r="0.7" fill="#eef0ff"/><circle class="tw" style="animation-delay:-0.71s;animation-duration:3.9s" cx="490" cy="342" r="0.7" fill="#eef0ff"/><circle class="tw" style="animation-delay:-0.36s;animation-duration:3.5s" cx="1075" cy="526" r="0.7" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.68s;animation-duration:2.5s" cx="1130" cy="229" r="0.7" fill="#eef0ff"/><circle class="tw" style="animation-delay:-1.49s;animation-duration:4.3s" cx="1158" cy="345" r="1.8" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.10s;animation-duration:2.5s" cx="541" cy="305" r="0.7" fill="#eef0ff"/><circle class="tw" style="animation-delay:-0.16s;animation-duration:3.5s" cx="1185" cy="431" r="0.7" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.21s;animation-duration:3.5s" cx="772" cy="208" r="1.1" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.85s;animation-duration:2.7s" cx="62" cy="489" r="1.4" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.54s;animation-duration:3.4s" cx="778" cy="167" r="1.1" fill="#eef0ff"/><circle class="tw" style="animation-delay:-0.33s;animation-duration:4.2s" cx="721" cy="418" r="1.1" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.96s;animation-duration:3.5s" cx="473" cy="232" r="0.9" fill="#eef0ff"/><circle class="tw" style="animation-delay:-0.00s;animation-duration:2.5s" cx="43" cy="462" r="1.1" fill="#eef0ff"/><circle class="tw" style="animation-delay:-0.92s;animation-duration:2.9s" cx="295" cy="255" r="0.7" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.34s;animation-duration:4.1s" cx="662" cy="172" r="1.4" fill="#eef0ff"/><circle class="tw" style="animation-delay:-1.70s;animation-duration:2.4s" cx="637" cy="427" r="0.9" fill="#eef0ff"/><circle class="tw" style="animation-delay:-1.53s;animation-duration:4.4s" cx="823" cy="187" r="1.4" fill="#eef0ff"/><circle class="tw" style="animation-delay:-0.51s;animation-duration:4.1s" cx="715" cy="204" r="1.1" fill="#eef0ff"/><circle class="tw" style="animation-delay:-0.79s;animation-duration:2.6s" cx="341" cy="170" r="0.9" fill="#eef0ff"/><circle class="tw" style="animation-delay:-0.18s;animation-duration:2.7s" cx="169" cy="208" r="0.7" fill="#eef0ff"/><circle class="tw" style="animation-delay:-0.86s;animation-duration:3.3s" cx="502" cy="389" r="1.1" fill="#eef0ff"/><circle class="tw" style="animation-delay:-0.89s;animation-duration:2.5s" cx="364" cy="525" r="1.8" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.29s;animation-duration:3.1s" cx="541" cy="206" r="1.8" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.32s;animation-duration:4.2s" cx="1120" cy="216" r="1.1" fill="#eef0ff"/><circle class="tw" style="animation-delay:-0.83s;animation-duration:2.5s" cx="633" cy="189" r="0.7" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.34s;animation-duration:2.7s" cx="1010" cy="470" r="0.9" fill="#eef0ff"/><circle class="tw" style="animation-delay:-1.77s;animation-duration:3.5s" cx="36" cy="219" r="1.4" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.84s;animation-duration:3.4s" cx="123" cy="364" r="1.8" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.67s;animation-duration:3.5s" cx="1187" cy="161" r="1.8" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.63s;animation-duration:3.5s" cx="669" cy="359" r="0.7" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.16s;animation-duration:2.4s" cx="1205" cy="175" r="0.9" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.67s;animation-duration:3.9s" cx="887" cy="327" r="1.4" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.64s;animation-duration:2.7s" cx="862" cy="161" r="0.9" fill="#eef0ff"/><circle class="tw" style="animation-delay:-1.49s;animation-duration:2.8s" cx="1041" cy="435" r="1.8" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.03s;animation-duration:3.1s" cx="792" cy="183" r="0.7" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.26s;animation-duration:2.4s" cx="106" cy="224" r="1.8" fill="#eef0ff"/><circle class="tw" style="animation-delay:-1.61s;animation-duration:2.3s" cx="57" cy="394" r="1.8" fill="#eef0ff"/><circle class="tw" style="animation-delay:-0.03s;animation-duration:4.4s" cx="982" cy="280" r="1.1" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.50s;animation-duration:2.4s" cx="752" cy="531" r="1.4" fill="#eef0ff"/><circle class="tw" style="animation-delay:-0.58s;animation-duration:2.7s" cx="452" cy="240" r="0.9" fill="#eef0ff"/><circle class="tw" style="animation-delay:-1.12s;animation-duration:3.9s" cx="157" cy="197" r="0.7" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.62s;animation-duration:2.4s" cx="600" cy="354" r="1.1" fill="#eef0ff"/><circle class="tw" style="animation-delay:-0.05s;animation-duration:2.8s" cx="27" cy="448" r="0.9" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.40s;animation-duration:2.3s" cx="777" cy="525" r="1.8" fill="#eef0ff"/><circle class="tw" style="animation-delay:-2.62s;animation-duration:3.7s" cx="332" cy="482" r="1.8" fill="#eef0ff"/>
+  <g class="up">
+  <text x="48" y="54" class="mono" font-size="16" letter-spacing="3.5" fill="#f472b6">04 <tspan fill="#7d7aa3">//</tspan> JOURNEY</text>
+  <text x="46" y="106" class="sans" font-size="48" font-weight="800" letter-spacing="-1.2" fill="url(#brand)">the road so far</text>
+  <rect x="48" y="124" width="96" height="4" rx="2" fill="url(#brand)" class="grow"/>
+</g>
+  <text x="1232" y="106" class="sans" font-size="18" fill="#b3b0d6" text-anchor="end">From a physics lab at CERN to banking apps for NatWest.</text>
+  <path d="M60 352 H1220" stroke="url(#lineG)" stroke-width="5" stroke-linecap="round" opacity=".4"/>
+  <path d="M60 352 H1220" stroke="url(#lineG)" stroke-width="2.4" stroke-dasharray="12 28" class="flow"/>
+  
+  <g class="up" style="animation-delay:0.20s">
+    <path d="M128 342 V288" stroke="#a78bfa" stroke-opacity=".5" stroke-dasharray="3 4"/>
+    <rect x="30.0" y="166" width="196" height="122" rx="18" fill="#0d0a26" fill-opacity=".9" stroke="#a78bfa" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="46.0" y="195" class="mono" font-size="14.5" font-weight="700" letter-spacing="1.2" fill="#a78bfa">2019 – 2023</text>
+    
+    <text x="46.0" y="222" class="sans" font-size="19" font-weight="700" fill="#eef0ff">NIT Durgapur</text>
+    <text x="46.0" y="250" class="sans" font-size="15.5" fill="#b3b0d6">B.Tech</text>
+    <text x="46.0" y="273" class="sans" font-size="15.5" fill="#7d7aa3">West Bengal, India</text>
+  </g>
+  <g class="up" style="animation-delay:0.32s">
+    <path d="M333 362 V400" stroke="#fb7185" stroke-opacity=".5" stroke-dasharray="3 4"/>
+    <rect x="235.0" y="400" width="196" height="122" rx="18" fill="#0d0a26" fill-opacity=".9" stroke="#fb7185" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="251.0" y="429" class="mono" font-size="14.5" font-weight="700" letter-spacing="1.2" fill="#fb7185">2021</text>
+    
+    <text x="251.0" y="456" class="sans" font-size="19" font-weight="700" fill="#eef0ff" textLength="164" lengthAdjust="spacingAndGlyphs">Digital Product School</text>
+    <text x="251.0" y="484" class="sans" font-size="15.5" fill="#b3b0d6">Mediwell · RN + ML</text>
+    <text x="251.0" y="507" class="sans" font-size="15.5" fill="#7d7aa3">Munich, Germany</text>
+  </g>
+  <g class="up" style="animation-delay:0.44s">
+    <path d="M538 342 V288" stroke="#fbbf24" stroke-opacity=".5" stroke-dasharray="3 4"/>
+    <rect x="440.0" y="166" width="196" height="122" rx="18" fill="#0d0a26" fill-opacity=".9" stroke="#fbbf24" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="456.0" y="195" class="mono" font-size="14.5" font-weight="700" letter-spacing="1.2" fill="#fbbf24">2021</text>
+    
+    <text x="456.0" y="222" class="sans" font-size="19" font-weight="700" fill="#eef0ff">IRIS-HEP Fellow</text>
+    <text x="456.0" y="250" class="sans" font-size="15.5" fill="#b3b0d6">Awkward Array testing</text>
+    <text x="456.0" y="273" class="sans" font-size="15.5" fill="#7d7aa3">Talk at PyHEP, CERN</text>
+  </g>
+  <g class="up" style="animation-delay:0.56s">
+    <path d="M743 362 V400" stroke="#22d3ee" stroke-opacity=".5" stroke-dasharray="3 4"/>
+    <rect x="645.0" y="400" width="196" height="122" rx="18" fill="#0d0a26" fill-opacity=".9" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="661.0" y="429" class="mono" font-size="14.5" font-weight="700" letter-spacing="1.2" fill="#22d3ee">2023 – 2026</text>
+    
+    <text x="661.0" y="456" class="sans" font-size="19" font-weight="700" fill="#eef0ff">Accenture</text>
+    <text x="661.0" y="484" class="sans" font-size="15.5" fill="#b3b0d6">Software Engineer</text>
+    <text x="661.0" y="507" class="sans" font-size="15.5" fill="#7d7aa3">React Native · Java</text>
+  </g>
+  <g class="up" style="animation-delay:0.68s">
+    <path d="M948 342 V288" stroke="#4ade80" stroke-opacity=".5" stroke-dasharray="3 4"/>
+    <rect x="850.0" y="166" width="196" height="122" rx="18" fill="#0d0a26" fill-opacity=".9" stroke="#4ade80" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="866.0" y="195" class="mono" font-size="14.5" font-weight="700" letter-spacing="1.2" fill="#4ade80">2026</text>
+    
+    <text x="866.0" y="222" class="sans" font-size="19" font-weight="700" fill="#eef0ff" textLength="164" lengthAdjust="spacingAndGlyphs">Google Summer of Code</text>
+    <text x="866.0" y="250" class="sans" font-size="15.5" fill="#b3b0d6">CircuitVerse · Flutter</text>
+    <text x="866.0" y="273" class="sans" font-size="15.5" fill="#7d7aa3">Server-driven UI</text>
+  </g>
+  <g class="up" style="animation-delay:0.80s">
+    <path d="M1153 362 V400" stroke="#f472b6" stroke-opacity=".5" stroke-dasharray="3 4"/>
+    <rect x="1055.0" y="400" width="196" height="122" rx="18" fill="#0d0a26" fill-opacity=".9" stroke="#f472b6" stroke-opacity="0.85" stroke-width="2"/>
+    <text x="1071.0" y="429" class="mono" font-size="14.5" font-weight="700" letter-spacing="1.2" fill="#f472b6">2026 → now</text>
+    <rect x="1193.0" y="413" width="44" height="20" rx="10" fill="#f472b6"/><text x="1215.0" y="427.5" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#07051a">NOW</text>
+    <text x="1071.0" y="456" class="sans" font-size="19" font-weight="700" fill="#eef0ff" textLength="164" lengthAdjust="spacingAndGlyphs">Publicis Sapient</text>
+    <text x="1071.0" y="484" class="sans" font-size="15.5" fill="#b3b0d6">Software Engineer</text>
+    <text x="1071.0" y="507" class="sans" font-size="15.5" fill="#7d7aa3">NatWest · RN · Spring</text>
+  </g>
+  
+  <circle cx="128" cy="352" r="10" fill="#07051a" stroke="#a78bfa" stroke-width="3"/>
+  <circle cx="128" cy="352" r="4" fill="#a78bfa"/>
+  <circle cx="128" cy="352" r="10" fill="none" stroke="#a78bfa" stroke-width="2" class="ping" style="animation-delay:0.59s"/>
+  <circle cx="333" cy="352" r="10" fill="#07051a" stroke="#fb7185" stroke-width="3"/>
+  <circle cx="333" cy="352" r="4" fill="#fb7185"/>
+  <circle cx="333" cy="352" r="10" fill="none" stroke="#fb7185" stroke-width="2" class="ping" style="animation-delay:2.35s"/>
+  <circle cx="538" cy="352" r="10" fill="#07051a" stroke="#fbbf24" stroke-width="3"/>
+  <circle cx="538" cy="352" r="4" fill="#fbbf24"/>
+  <circle cx="538" cy="352" r="10" fill="none" stroke="#fbbf24" stroke-width="2" class="ping" style="animation-delay:4.12s"/>
+  <circle cx="743" cy="352" r="10" fill="#07051a" stroke="#22d3ee" stroke-width="3"/>
+  <circle cx="743" cy="352" r="4" fill="#22d3ee"/>
+  <circle cx="743" cy="352" r="10" fill="none" stroke="#22d3ee" stroke-width="2" class="ping" style="animation-delay:5.89s"/>
+  <circle cx="948" cy="352" r="10" fill="#07051a" stroke="#4ade80" stroke-width="3"/>
+  <circle cx="948" cy="352" r="4" fill="#4ade80"/>
+  <circle cx="948" cy="352" r="10" fill="none" stroke="#4ade80" stroke-width="2" class="ping" style="animation-delay:7.66s"/>
+  <circle cx="1153" cy="352" r="13" fill="#07051a" stroke="#f472b6" stroke-width="3"/>
+  <circle cx="1153" cy="352" r="5" fill="#f472b6"/>
+  <circle cx="1153" cy="352" r="10" fill="none" stroke="#f472b6" stroke-width="2" class="ping" style="animation-delay:9.42s"/>
+  <g class="moving"><circle r="22" fill="url(#comet)"/><circle r="4.5" fill="#fff"/>
+    <animateMotion dur="10s" repeatCount="indefinite" path="M60 352 H1220" calcMode="linear"/></g>
+</g>
+<rect x=".75" y=".75" width="1278.5" height="558.5" rx="25.5" fill="none" stroke="url(#brand)" stroke-opacity=".45" stroke-width="1.5"/>
+</svg>
